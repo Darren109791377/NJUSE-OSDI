@@ -1,0 +1,20 @@
+# secrets / local environment
+.env
+.env.*
+.venv/
+
+# runtime state produced by the enhanced scheduler and benchmarks
+aios_state/
+benchmark/results/
+**/aios_state/
+**/proc/
+**/root/
+**/logs/
+**/context_restoration/
+
+# python caches
+__pycache__/
+*.pyc
+.pytest_cache/
+*.db
+*.jsonl
